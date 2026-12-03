@@ -393,6 +393,8 @@ Techniques and case studies for transferring policies trained in simulation to r
 <!-- tags: tool, open-source, research-only -->
 - [BeyondMimic](https://arxiv.org/abs/2508.08241) — Sim-to-real humanoid motion-tracking pipeline that reproduces highly dynamic human motions on hardware and adds a guided diffusion policy for test-time control.
 <!-- tags: paper, research-only -->
+- [Unitree Isaac Lab 3.0 Sim-to-Real Migrator](https://github.com/zbrteamo/unitree-isaaclab3-sim2real-migrator) — Zero-dependency offline preflight CLI auditing `.npz` quaternion `xyzw` conventions, fresh-clone `libonnxruntime.so` paths, and Eigen UB patterns for Isaac Lab 3.0 to Unitree C++ deployment.
+<!-- tags: tool, open-source -->
 
 ## Safety & Robustness
 
