@@ -1,16 +1,7 @@
 name: site-build
 
 on:
-  pull_request:
-    paths:
-      - website/**
-      - .github/workflows/site-build.yml
-  push:
-    branches:
-      - main
-    paths:
-      - website/**
-      - .github/workflows/site-build.yml
+  workflow_dispatch:
 
 permissions:
   contents: read

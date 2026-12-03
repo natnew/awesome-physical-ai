@@ -178,13 +178,13 @@ Open a [**Category proposal**](https://github.com/natnew/awesome-physical-ai/iss
 
 ## Continuous integration
 
-Checks are path-filtered; not every PR triggers every workflow. The [workflow files](.github/workflows) define the current triggers:
+Validation workflows in [`.github/workflows`](.github/workflows) are configured for on-demand (`workflow_dispatch`) execution:
 
-- **`site-build`** — runs for website or site-build workflow changes, using Node.js 20 and `npm ci` followed by `npm run build` in `website/`. Build errors and broken internal docs links fail the check.
-- **`link-check`** — runs for README, website docs, or link-check configuration changes. It checks catalog and docs links with lychee, subject to `.lycheeignore`.
-- **`lint`** — runs for README, website docs, template, or lint workflow changes. Markdown/MDX lint is advisory; issue-form YAML validation is not.
+- **`site-build`** — builds the website using Node.js 20 and `npm ci` followed by `npm run build` in `website/`. Build errors and broken internal docs links fail the check.
+- **`link-check`** — checks catalog and docs links with lychee, subject to `.lycheeignore`.
+- **`lint`** — runs advisory Markdown/MDX lint and validates issue-form YAML and the PR template.
 
-The entry-count script is a local check and is not currently run by CI. Changes only to this guide, `CODE_OF_CONDUCT.md`, or `SECURITY.md` do not trigger these three workflows.
+The entry-count script is a local check. Run the checks relevant to your change locally before opening a pull request.
 
 ### Reproducing locally
 
@@ -218,9 +218,9 @@ If a link is verified-good in a browser but consistently fails in CI (e.g. a hos
 
 ## Periodic review
 
-The list is reviewed **monthly** to prune stale entries, rebalance category depths, and refresh "Start here" highlights. The [curation-review workflow](.github/workflows/curation-review.yml) runs on the first of each month at 09:00 UTC and can also be triggered manually. It keeps one review issue open, noting later cycles on an existing review rather than creating duplicates. Follow the [Review process](website/docs/workflow-review.mdx) and submit one review PR. A local, gitignored `REVIEW.md` may contain maintainer notes; contributors do not need that file.
+The list is reviewed **monthly** to prune stale entries, rebalance category depths, and refresh "Start here" highlights. The [curation-review workflow](.github/workflows/curation-review.yml) can be triggered manually via `workflow_dispatch`. It keeps one review issue open, noting later cycles on an existing review rather than creating duplicates. Follow the [Review process](website/docs/workflow-review.mdx) and submit one review PR. A local, gitignored `REVIEW.md` may contain maintainer notes; contributors do not need that file.
 
-To kick off an ad-hoc review between scheduled runs, open a [**Curation review**](https://github.com/natnew/awesome-physical-ai/issues/new/choose) issue.
+To kick off an ad-hoc review, open a [**Curation review**](https://github.com/natnew/awesome-physical-ai/issues/new/choose) issue.
 
 ## Awesome list inclusion
 
