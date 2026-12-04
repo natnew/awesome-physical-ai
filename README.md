@@ -32,10 +32,10 @@ Built for researchers and practitioners across the stack — from foundations to
 <p align="center">
 
 
-  <sub><strong>Last updated:</strong> 2026-11-12 &middot; <strong>258 entries</strong> across 14 canonical categories</sub>
+  <sub><strong>Last updated:</strong> 2026-12-04 &middot; <strong>263 entries</strong> across 14 canonical categories</sub>
 
 
-  <sub><strong>Last updated:</strong> 2026-10-28 &middot; <strong>238 entries</strong> across 14 canonical categories</sub>
+  <sub><strong>Last updated:</strong> 2026-12-04 &middot; <strong>263 entries</strong> across 14 canonical categories</sub>
 
   <sub><strong>Last updated:</strong> 2026-11-5 &middot; <strong>258 entries</strong> across 14 canonical categories</sub>
 
@@ -457,6 +457,8 @@ Middleware, runtime stacks, and reference patterns for shipping robots in produc
 - [Open-RMF](https://www.open-rmf.org/) — Open-source framework for multi-robot, multi-vendor fleet orchestration.
 - [DDS Security (OMG Spec)](https://www.omg.org/spec/DDS-SECURITY/) — Reference standard for authenticated, encrypted robot data buses (used by ROS 2).
 - [Foxglove](https://foxglove.dev/) — Observability and visualisation stack for robotics telemetry, logs, and replay.
+- [PhysicalFleet](https://physicalfleet.io) — Platform for intelligent robots from development to production, covering teleoperation, ROS and model monitoring, phased OTA updates and remote debugging, free for up to 3 devices.
+<!-- tags: tool, commercial -->
 - [micro-ROS](https://micro.ros.org/) — ROS 2 client stack for microcontrollers and embedded real-time robot components.
 - [ros2_control](https://control.ros.org/) — Standardized hardware abstraction and controller framework for production robot actuation.
 - [BehaviorTree.CPP](https://www.behaviortree.dev/) — Widely adopted behavior-tree runtime for deterministic task orchestration.
