@@ -32,7 +32,7 @@ Built for researchers and practitioners across the stack — from foundations to
 <p align="center">
 
 
-  <sub><strong>Last updated:</strong> 2026-11-12 &middot; <strong>258 entries</strong> across 14 canonical categories</sub>
+  <sub><strong>Last updated:</strong> 2026-12-13 &middot; <strong>263 entries</strong> across 14 canonical categories</sub>
 
 
   <sub><strong>Last updated:</strong> 2026-10-28 &middot; <strong>238 entries</strong> across 14 canonical categories</sub>
@@ -221,6 +221,8 @@ Harnesses, metrics, and methodology for measuring robot policy performance, robu
 - [nuPlan Devkit](https://github.com/motional/nuplan-devkit) — End-to-end planning evaluation stack with documented metrics and simulation loops.
 - [Waymo Open Challenges](https://waymo.com/open/challenges/) — Public challenge suite with fixed protocols for forecasting and planning evaluation.
 - [LeRobot Evaluation Scripts](https://github.com/huggingface/lerobot) — Practical evaluation tooling for imitation-learning and policy-regression checks.
+- [Modo](https://github.com/CLICKPCLICK/modo-sim) — Open-source MuJoCo simulator and benchmark that checks whether a learned world model ranks robot policies the same way physics does, using rank correlation, MMRV and per-policy scoring bias.
+<!-- tags: benchmark, open-source, research-only -->
 - [RoboHive](https://github.com/vikashplus/robohive) — Benchmarking suite with standardized tasks and scoring across manipulation and locomotion.
 - [Deep RL That Matters](https://arxiv.org/abs/1709.06560) — Foundational paper on statistical pitfalls and reproducibility in RL evaluation.
 - [Empirical Design in Reinforcement Learning](https://arxiv.org/abs/2102.03479) — Guidance on experimental design choices that materially affect reported results.
