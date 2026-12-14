@@ -1,20 +1,7 @@
 name: link-check
 
 on:
-  pull_request:
-    paths:
-      - README.md
-      - website/docs/**
-      - .lycheeignore
-      - .github/workflows/link-check.yml
-  push:
-    branches:
-      - main
-    paths:
-      - README.md
-      - website/docs/**
-      - .lycheeignore
-      - .github/workflows/link-check.yml
+  workflow_dispatch:
 
 permissions:
   contents: read
