@@ -32,12 +32,7 @@ Built for researchers and practitioners across the stack — from foundations to
 <p align="center">
 
 
-  <sub><strong>Last updated:</strong> 2026-11-12 &middot; <strong>258 entries</strong> across 14 canonical categories</sub>
-
-
-  <sub><strong>Last updated:</strong> 2026-10-28 &middot; <strong>238 entries</strong> across 14 canonical categories</sub>
-
-  <sub><strong>Last updated:</strong> 2026-11-5 &middot; <strong>258 entries</strong> across 14 canonical categories</sub>
+  <sub><strong>Last updated:</strong> 2026-12-11 &middot; <strong>263 entries</strong> across 14 canonical categories</sub>
 
 
 
@@ -177,6 +172,8 @@ Large-scale teleoperation, demonstration, and interaction datasets used to train
 - [CALVIN ABC-D](https://github.com/mees/calvin) — Language-conditioned manipulation dataset for long-horizon policy training and evaluation.
 - [EPIC-KITCHENS-100](https://epic-kitchens.github.io/2021) — Egocentric video corpus useful for action understanding and embodied perception pretraining.
 - [Talos Electrician Tactile Glove Sample](https://huggingface.co/datasets/talosdataworks/electrician-conduit-subpanel-two-hand-tactile-glove-sample) — Egocentric stereo video with two-hand tactile-glove force and 3D hand pose from real electrical work; free sample in LeRobot format.
+- [Kalanos](https://github.com/KalanosAI/kalanos) — Audits LeRobot recordings locally for frozen camera frames, flatlined signals, and timing issues before training.
+<!-- tags: tool, open-source -->
 - [nuScenes](https://www.nuscenes.org/) — Multisensor autonomous-driving dataset with rich annotations for perception and planning research.
 - [Waymo Open Dataset](https://waymo.com/open/) — Large-scale real-world driving dataset used for perception, motion forecasting, and closed-loop autonomy studies.
 - [Argoverse 2](https://www.argoverse.org/av2.html) — High-quality motion-forecasting and 3D tracking datasets for real-world embodied prediction tasks.
