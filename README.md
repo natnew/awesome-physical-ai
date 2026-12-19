@@ -658,6 +658,7 @@ Major venues for robotics and AI research.
 - [ICLR](https://iclr.cc/) - International Conference on Learning Representations.
 - [HRI](https://humanrobotinteraction.org/) - ACM/IEEE International Conference on Human-Robot Interaction.
 - [Humanoids](https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/humanoids) - IEEE-RAS International Conference on Humanoid Robots.
+- [Safe Physical AI Workshop](https://safephysicalai.github.io) - IJCAI-ECAI 2026 workshop on verification, uncertainty quantification, and human-robot interaction for safe embodied systems, with informal proceedings.
 
 ## Community
 
