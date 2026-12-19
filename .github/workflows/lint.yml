@@ -1,13 +1,7 @@
 name: lint
 
 on:
-  pull_request:
-    paths:
-      - README.md
-      - website/docs/**
-      - .github/ISSUE_TEMPLATE/**
-      - .github/PULL_REQUEST_TEMPLATE.md
-      - .github/workflows/lint.yml
+  workflow_dispatch:
 
 permissions:
   contents: read

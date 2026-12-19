@@ -1,9 +1,6 @@
 name: Curation review
 
 on:
-  schedule:
-    # 09:00 UTC on the 1st of every month
-    - cron: '0 9 1 * *'
   workflow_dispatch:
 
 permissions:

@@ -32,12 +32,8 @@ Built for researchers and practitioners across the stack — from foundations to
 <p align="center">
 
 
-  <sub><strong>Last updated:</strong> 2026-11-9 &middot; <strong>258 entries</strong> across 14 canonical categories</sub>
+  <sub><strong>Last updated:</strong> 2026-12-19 &middot; <strong>265 entries</strong> across 14 canonical categories</sub>
 
-
-  <sub><strong>Last updated:</strong> 2026-10-28 &middot; <strong>238 entries</strong> across 14 canonical categories</sub>
-
-  <sub><strong>Last updated:</strong> 2026-11-5 &middot; <strong>258 entries</strong> across 14 canonical categories</sub>
 
 
 
@@ -157,6 +153,8 @@ Physics engines and high-fidelity simulation environments for robotics and embod
 <!-- tags: simulator, tool, commercial -->
 - [Newton](https://github.com/newton-physics/newton) — GPU-accelerated open-source physics engine built on NVIDIA Warp with MuJoCo Warp as its main solver, initiated by Disney Research, Google DeepMind and NVIDIA and hosted by the Linux Foundation.
 <!-- tags: simulator, open-source -->
+- [Alloy](https://github.com/argonrobotics-ai/alloy) — Multi-material, GPU-parallel physics engine for robot learning that simulates robots, cloth, cables, liquids, sand and soft bodies, built on Newton and MuJoCo Warp.
+<!-- tags: simulator, open-source -->
 
 ## Datasets
 
@@ -175,6 +173,8 @@ Large-scale teleoperation, demonstration, and interaction datasets used to train
 - [CALVIN ABC-D](https://github.com/mees/calvin) — Language-conditioned manipulation dataset for long-horizon policy training and evaluation.
 - [EPIC-KITCHENS-100](https://epic-kitchens.github.io/2021) — Egocentric video corpus useful for action understanding and embodied perception pretraining.
 - [Talos Electrician Tactile Glove Sample](https://huggingface.co/datasets/talosdataworks/electrician-conduit-subpanel-two-hand-tactile-glove-sample) — Egocentric stereo video with two-hand tactile-glove force and 3D hand pose from real electrical work; free sample in LeRobot format.
+- [Kalanos](https://github.com/KalanosAI/kalanos) — Audits LeRobot recordings locally for frozen camera frames, flatlined signals, and timing issues before training.
+<!-- tags: tool, open-source -->
 - [nuScenes](https://www.nuscenes.org/) — Multisensor autonomous-driving dataset with rich annotations for perception and planning research.
 - [Waymo Open Dataset](https://waymo.com/open/) — Large-scale real-world driving dataset used for perception, motion forecasting, and closed-loop autonomy studies.
 - [Argoverse 2](https://www.argoverse.org/av2.html) — High-quality motion-forecasting and 3D tracking datasets for real-world embodied prediction tasks.
@@ -291,7 +291,7 @@ Generative and predictive models of physical dynamics used for planning, simulat
 <!-- tags: paper, framework -->
 - [NVIDIA Cosmos](https://developer.nvidia.com/cosmos) — World foundation model platform whose current [Cosmos 3](https://github.com/nvidia/cosmos) family (Edge, Nano and Super) provides open omnimodal models that act as world models and as backbones for world-action models.
 <!-- tags: tool, commercial -->
-- [Genie 2 (DeepMind)](https://deepmind.google/discover/blog/genie-2-a-large-scale-foundation-world-model/) — Foundation world model that generates interactive, controllable 3D environments.
+- [Genie (DeepMind)](https://deepmind.google/models/genie) — Foundation world model family that generates interactive, controllable 3D environments, from Genie 2 to the real-time Genie 3 and Genie 4.
 <!-- tags: paper, framework -->
 - [DreamerV3](https://danijar.com/project/dreamerv3/) — General world-model algorithm achieving strong results across 150+ tasks with fixed hyperparameters.
 - [DayDreamer](https://danijar.com/project/daydreamer/) — World models applied to physical robot learning for sample-efficient skill acquisition.
@@ -516,6 +516,8 @@ Organisations advancing Physical AI through foundation models, humanoids, and ap
 - [Sunday Robotics](https://www.sunday.ai/) — Building generalist robots and foundation models for physical intelligence.
 - [Waddle Labs](https://www.waddlelabs.ai) — Applied AI lab building LLM agents that write and iteratively revise robot control code from natural-language goals using camera feedback.
 - [Talos Dataworks](https://talosdataworks.com) — Collects egocentric video and tactile-glove hand data from skilled tradespeople for training manipulation policies.
+- [Humyn Labs](https://humynlabs.ai) — Collects real-world egocentric data for robot learning (stereo video, depth, hand tracking, IMU, narration) and publishes CC BY 4.0 sample datasets on Hugging Face.
+<!-- tags: dataset, commercial -->
 
 ---
 
@@ -546,6 +548,7 @@ Hands-on learning resources.
 - [PyBullet Quickstart](https://docs.google.com/document/d/10sXEhzFRSnvFcl3XxNGhnD4N2SedqwdAvK3dsihxVUA/) - Getting started with PyBullet simulation.
 - [Open X-Embodiment Tutorial](https://colab.research.google.com/github/google-deepmind/open_x_embodiment/blob/main/colabs/Open_X_Embodiment_Datasets.ipynb) - Working with the largest robotics dataset.
 - [Diffusion Policy Tutorial](https://diffusion-policy.cs.columbia.edu/) - Implementation guide for diffusion-based robot policies.
+- [Physical AI Glossary](https://maxversace.com/physical-ai-glossary) - Defines 26 Physical AI terms in plain words, from Sim2Real and world models to continual learning.
 
 ## Key Papers
 
