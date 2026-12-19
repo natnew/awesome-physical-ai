@@ -32,7 +32,7 @@ Built for researchers and practitioners across the stack — from foundations to
 <p align="center">
 
 
-  <sub><strong>Last updated:</strong> 2026-12-19 &middot; <strong>269 entries</strong> across 14 canonical categories</sub>
+  <sub><strong>Last updated:</strong> 2026-12-19 &middot; <strong>270 entries</strong> across 14 canonical categories</sub>
 
 
 
@@ -449,6 +449,7 @@ Standards, frameworks, and policy guidance relevant to deploying Physical AI sys
 - [ISO 13482](https://www.iso.org/standard/53820.html) — Safety standard for personal care robots operating near people.
 - [UL 4600](https://standardscatalog.ul.com/standards/en/standard_4600) — Safety case standard for autonomous products and systems.
 - [ISO 26262](https://www.iso.org/standard/43464.html) — Functional safety standard for electrical and software systems in road vehicles.
+- [Humanoid Record](https://humanoidrecord.com) — Source-linked registry of humanoid robots that keeps manufacturer claims, independent demonstrations, physical receipt, and autonomy apart; [methodology](https://humanoidrecord.com/methodology/), CC BY 4.0 [Zenodo snapshot](https://doi.org/10.5281/zenodo.22919640).
 
 ## Production Patterns / Reference Architectures
 
