@@ -32,12 +32,8 @@ Built for researchers and practitioners across the stack — from foundations to
 <p align="center">
 
 
-  <sub><strong>Last updated:</strong> 2026-11-26 &middot; <strong>264 entries</strong> across 14 canonical categories</sub>
+  <sub><strong>Last updated:</strong> 2026-12-19 &middot; <strong>269 entries</strong> across 14 canonical categories</sub>
 
-
-  <sub><strong>Last updated:</strong> 2026-10-28 &middot; <strong>238 entries</strong> across 14 canonical categories</sub>
-
-  <sub><strong>Last updated:</strong> 2026-11-5 &middot; <strong>258 entries</strong> across 14 canonical categories</sub>
 
 
 
@@ -177,10 +173,13 @@ Large-scale teleoperation, demonstration, and interaction datasets used to train
 - [CALVIN ABC-D](https://github.com/mees/calvin) — Language-conditioned manipulation dataset for long-horizon policy training and evaluation.
 - [EPIC-KITCHENS-100](https://epic-kitchens.github.io/2021) — Egocentric video corpus useful for action understanding and embodied perception pretraining.
 - [Talos Electrician Tactile Glove Sample](https://huggingface.co/datasets/talosdataworks/electrician-conduit-subpanel-two-hand-tactile-glove-sample) — Egocentric stereo video with two-hand tactile-glove force and 3D hand pose from real electrical work; free sample in LeRobot format.
+- [Kalanos](https://github.com/KalanosAI/kalanos) — Audits LeRobot recordings locally for frozen camera frames, flatlined signals, and timing issues before training.
+<!-- tags: tool, open-source -->
 - [Autelica Three-Drone Jog Sample](https://autelica.com/sample) — Eight-second jog filmed by three moving drones with no markers or timecode, with per-frame camera poses, metric 3D body joints, foot contacts and a retargeted Unitree G1 trajectory; CC BY 4.0.
 - [nuScenes](https://www.nuscenes.org/) — Multisensor autonomous-driving dataset with rich annotations for perception and planning research.
 - [Waymo Open Dataset](https://waymo.com/open/) — Large-scale real-world driving dataset used for perception, motion forecasting, and closed-loop autonomy studies.
 - [Argoverse 2](https://www.argoverse.org/av2.html) — High-quality motion-forecasting and 3D tracking datasets for real-world embodied prediction tasks.
+- [Open Robot Dataset Spec Ledger](https://bestrobottrainingdata.com/dataset-spec-ledger) — Source-linked comparison of 25 open academic robot datasets across 13 specification fields, including control rate, sensors, calibration releases and data terms, with a CSV download.
 
 ## Benchmarks
 
@@ -205,6 +204,8 @@ Task suites and standardised evaluations for manipulation, locomotion, and embod
 <!-- tags: benchmark, open-source -->
 - [QuantiPhy](https://quantiphy.stanford.edu) — Benchmark of 3,300+ video-text instances testing whether vision-language models can numerically estimate object size, velocity and acceleration (CVPR 2026).
 <!-- tags: benchmark, paper -->
+- [Street Crossing Challenge](https://huggingface.co/spaces/roaddata-ai/street-crossing-challenge) — Leaderboard for humanoid and wheeled robots crossing a real Jersey City crosswalk in an NVIDIA Isaac Sim twin, with the real crowd replayed from dashcam footage and scores recomputed from run logs.
+<!-- tags: benchmark, research-only -->
 
 ## Evaluation Methodology
 
@@ -231,6 +232,8 @@ Harnesses, metrics, and methodology for measuring robot policy performance, robu
 <!-- tags: tool, benchmark, open-source -->
 - [PhyCritic (NVIDIA)](https://arxiv.org/abs/2602.11124) — Multimodal critic models trained with two-stage RL to judge physical perception and reasoning, for use as evaluators and reward models in physical AI (CVPR 2026).
 <!-- tags: paper -->
+- [policy-crosscheck](https://github.com/Helpforce-AI/policy-crosscheck) — Runs an Isaac Lab Unitree Go2 locomotion policy unchanged in MuJoCo and Genesis with a matched control loop, seeds and fall rule, and reports falls and body clearance per seed.
+<!-- tags: tool, open-source, research-only -->
 
 ## Robotics Foundation Models
 
@@ -518,6 +521,8 @@ Organisations advancing Physical AI through foundation models, humanoids, and ap
 - [Sunday Robotics](https://www.sunday.ai/) — Building generalist robots and foundation models for physical intelligence.
 - [Waddle Labs](https://www.waddlelabs.ai) — Applied AI lab building LLM agents that write and iteratively revise robot control code from natural-language goals using camera feedback.
 - [Talos Dataworks](https://talosdataworks.com) — Collects egocentric video and tactile-glove hand data from skilled tradespeople for training manipulation policies.
+- [Humyn Labs](https://humynlabs.ai) — Collects real-world egocentric data for robot learning (stereo video, depth, hand tracking, IMU, narration) and publishes CC BY 4.0 sample datasets on Hugging Face.
+<!-- tags: dataset, commercial -->
 - [Autelica](https://autelica.com) — Checks and measures real-world capture data for robot learning: per-second footage QA, calibrated cameras, metric 3D hands and bodies, and egocentric, multi-view and multi-drone datasets.
 
 ---
