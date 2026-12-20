@@ -32,7 +32,7 @@ Built for researchers and practitioners across the stack — from foundations to
 <p align="center">
 
 
-  <sub><strong>Last updated:</strong> 2026-12-19 &middot; <strong>269 entries</strong> across 14 canonical categories</sub>
+  <sub><strong>Last updated:</strong> 2026-12-20 &middot; <strong>270 entries</strong> across 14 canonical categories</sub>
 
 
 
@@ -505,6 +505,7 @@ Organisations advancing Physical AI through foundation models, humanoids, and ap
 - [Physical Intelligence (π)](https://www.physicalintelligence.company/) — Foundation models for general-purpose robots; developer of π0.
 - [Figure](https://www.figure.ai/) — Humanoid robotics company building general-purpose bipedal platforms with VLA-driven control.
 - [1X Technologies](https://www.1x.tech/) — Humanoid robots designed for safe human interaction and home environments.
+- [Bagel Labs](https://www.bagel.com) — Toronto physical AI research lab that publishes world-action models, checkpoints and evaluation code for robot manipulation.
 - [Boston Dynamics](https://bostondynamics.com/) — Pioneers of dynamic legged and humanoid platforms (Spot, Atlas) with active research arm.
 - [Agility Robotics](https://agilityrobotics.com/) — Maker of Digit, a bipedal logistics robot deployed in commercial warehouses.
 - [Apptronik](https://apptronik.com/) — Humanoid robotics company building Apollo for industrial applications.
