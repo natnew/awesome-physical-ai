@@ -643,6 +643,7 @@ Physical robots for research and development.
 - [Gearotons M17](https://github.com/tomrodinger/servomotor) - Open-source NEMA 17 integrated servomotor with built-in driver, motion controller and encoder, controlled over RS-485.
 - [SO-ARM 102](https://github.com/roboninecom/SO-ARM-102) - 3D-printable leader-follower arm with five arm degrees of freedom plus a parallel gripper, open CAD, a bill of materials, assembly instructions, and a follower URDF for LeRobot workflows.
 <!-- tags: open-source -->
+- [OpenZilo](https://github.com/ziloai/OpenZilo) - Smart-ring development platform with a Python SDK for using speech and hand gestures as inputs for robot interaction.
 
 
 ## Conferences
