@@ -32,7 +32,7 @@ Built for researchers and practitioners across the stack — from foundations to
 <p align="center">
 
 
-  <sub><strong>Last updated:</strong> 2026-12-19 &middot; <strong>269 entries</strong> across 14 canonical categories</sub>
+  <sub><strong>Last updated:</strong> 2026-12-24 &middot; <strong>270 entries</strong> across 14 canonical categories</sub>
 
 
 
@@ -429,6 +429,8 @@ Tools, benchmarks, and methodology for safe exploration, robustness testing, and
 <!-- tags: tool, open-source, research-only -->
 - [BadVLA](https://arxiv.org/abs/2505.16640) — Backdoor attack on vision-language-action models that triggers deviant behaviour while preserving clean-task performance, exposing a security risk in fine-tuned VLAs (NeurIPS 2025).
 <!-- tags: paper -->
+- [haud](https://github.com/darg-labs/haud) — Runtime safety shield that checks every action of an RL policy, LLM planner or VLA against rules written as answer-set denials or plain English, blocking or replacing unsafe actions; on 100 sealed toy-warehouse tasks a 3B LLM planner broke a hard rule on 56 without it and on none with it.
+<!-- tags: tool, open-source, research-only -->
 
 ## Governance & Policy
 
