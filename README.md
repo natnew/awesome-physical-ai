@@ -407,6 +407,8 @@ Tools, benchmarks, and methodology for safe exploration, robustness testing, and
 - [Constrained Policy Optimization (Achiam et al.)](https://arxiv.org/abs/1705.10528) — Canonical algorithmic framework for constrained safe RL.
 - [Provael](https://github.com/provael/provael) — Red-team harness for VLA robot policies in simulation on LIBERO, reporting attack success rate beside a benign control with 95% intervals.
 <!-- tags: tool, open-source, research-only -->
+- [qnsai-constraint-bench](https://github.com/ofraMesseJ/qnsai-constraint-bench) - Zero-dependency MIT Rust 2021 neuro-symbolic safety verifier (288.9 ns/op) with C-ABI FFI and a ROS 2 wrapper for real-time robotics control loops.
+<!-- tags: tool, open-source -->
 - [Realistic Adversarial Driving (Wang et al.)](https://arxiv.org/abs/2003.01197) — Methodology for stress-testing autonomous driving policies under adversarial conditions.
 - [Robot Trust & Safety (Stanford CRFM)](https://crfm.stanford.edu/) — Foundation-model centre research including robotic safety, evaluation, and failure modes.
 - [Scenic](https://scenic-lang.org/) — Probabilistic scenario-description language for specifying and generating stress-test scenes for autonomy.
