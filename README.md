@@ -176,6 +176,7 @@ Large-scale teleoperation, demonstration, and interaction datasets used to train
 - [Kalanos](https://github.com/KalanosAI/kalanos) — Audits LeRobot recordings locally for frozen camera frames, flatlined signals, and timing issues before training.
 <!-- tags: tool, open-source -->
 - [Autelica Three-Drone Jog Sample](https://autelica.com/sample) — Eight-second jog filmed by three moving drones with no markers or timecode, with per-frame camera poses, metric 3D body joints, foot contacts and a retargeted Unitree G1 trajectory; CC BY 4.0.
+- [Intelligent Motion SEA Egocentric Sample](https://huggingface.co/datasets/intelligent-motion/intelligent-motion-sea-ego-sample) — Real-workplace global-shutter stereo egocentric evaluation clips from Southeast Asia paired with MIT manifest validation and stereo/IMU splitting tooling ([ego-dataset-spec](https://github.com/intelligent-motion/ego-dataset-spec)).
 - [nuScenes](https://www.nuscenes.org/) — Multisensor autonomous-driving dataset with rich annotations for perception and planning research.
 - [Waymo Open Dataset](https://waymo.com/open/) — Large-scale real-world driving dataset used for perception, motion forecasting, and closed-loop autonomy studies.
 - [Argoverse 2](https://www.argoverse.org/av2.html) — High-quality motion-forecasting and 3D tracking datasets for real-world embodied prediction tasks.
@@ -524,6 +525,7 @@ Organisations advancing Physical AI through foundation models, humanoids, and ap
 - [Humyn Labs](https://humynlabs.ai) — Collects real-world egocentric data for robot learning (stereo video, depth, hand tracking, IMU, narration) and publishes CC BY 4.0 sample datasets on Hugging Face.
 <!-- tags: dataset, commercial -->
 - [Autelica](https://autelica.com) — Checks and measures real-world capture data for robot learning: per-second footage QA, calibrated cameras, metric 3D hands and bodies, and egocentric, multi-view and multi-drone datasets.
+- [Intelligent Motion](https://intelligentmotion.ai) — Southeast Asia Physical AI Data Collection as a Service (Vietnam & Indonesia) capturing real-workplace stereo egocentric video, handheld UMI grippers, and wrist-mounted camera data directly on-site.
 
 ---
 
