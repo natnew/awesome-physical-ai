@@ -372,6 +372,7 @@ Legged, bipedal, and humanoid locomotion — controllers, learning approaches, a
 - [FLD — Fourier Latent Dynamics (MIT Biomimetics)](https://github.com/mit-biomimetics/fld) — Periodic motion latent representation for learning agile, natural-looking legged locomotion (ICLR 2024).
 - [WASABI (Max Planck / Martius Lab)](https://github.com/martius-lab/wasabi) — Versatile skill learning for quadrupeds via unsupervised motion-prior discovery from unlabeled reference data.
 - [CASSI (Max Planck / Martius Lab)](https://github.com/martius-lab/cassi) — Self-supervised adversarial imitation of unlabeled mixed motions for versatile quadruped skill control (ICRA 2023).
+- [itwalks](https://github.com/abdumutalipabay0/itwalks) — Open-loop gait search for small legged robots in MuJoCo on a CPU, with a comparison of the hobby servos that can carry the gait.
 
 ## Sim-to-Real
 
