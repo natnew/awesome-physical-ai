@@ -405,7 +405,7 @@ Tools, benchmarks, and methodology for safe exploration, robustness testing, and
 - [Safety Gym (OpenAI)](https://github.com/openai/safety-gym) — Environments for benchmarking constrained and safe-exploration RL.
 - [Safe Control Gym](https://github.com/utiasDSL/safe-control-gym) — Benchmark suite for safe learning-based control with constraints and disturbances.
 - [Constrained Policy Optimization (Achiam et al.)](https://arxiv.org/abs/1705.10528) — Canonical algorithmic framework for constrained safe RL.
-- [DTS Robotics Safety Index](https://digitaltwinsecurity.ai/robotics-safety-index) — Independent benchmark that stress tests open walking controllers for the Unitree G1 in MuJoCo and ranks them over nine tests of 100 runs each, with the results files to download.
+- [DTS Robotics Safety Index](https://digitaltwinsecurity.ai/robotics-safety-index) — Independent benchmark that stress tests open robot controllers in simulation and ranks them: nine walking controllers for the Unitree G1 in MuJoCo over thirteen tests of 100 runs each, and the four Nav2 controllers on a TurtleBot 4, with the results files to download.
 <!-- tags: benchmark -->
 - [Provael](https://github.com/provael/provael) — Red-team harness for VLA robot policies in simulation on LIBERO, reporting attack success rate beside a benign control with 95% intervals.
 <!-- tags: tool, open-source, research-only -->
