@@ -739,6 +739,7 @@ Other curated lists covering adjacent topics.
 - [Bipedal Robot Learning Collection](https://github.com/zita-ch/bipedal-robot-learning-collection) - Curated bipedal/humanoid robot-learning papers with a sim-to-real focus.
 - [Botstest](https://botstest.com) - Categorized embodied-AI and robotics reference directory covering robot learning, simulation, models, datasets, and hardware.
 - [Awesome VLA for Humanoid Robots (OpenDriveLab)](https://github.com/OpenDriveLab/WholebodyVLA) - Paper list on vision-language-action models for humanoid robots, maintained in the WholeBodyVLA (ICLR 2026) repository.
+- [Open Robotics & Physical AI Index](https://github.com/robosignal/open-robotics-index) - Open CC BY 4.0 index mapping 18,405 robotics and physical-AI companies across 110 markets and 12 verticals.
 
 ---
 
