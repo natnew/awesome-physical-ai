@@ -725,6 +725,7 @@ Researchers, engineers, and practitioners shaping Physical AI.
 Other curated lists covering adjacent topics.
 
 - [Awesome LLM Robotics](https://github.com/GT-RIPL/Awesome-LLM-Robotics) - LLM/VLM applications in robotics.
+- [Awesome Physical AI Field Guide](https://github.com/Premchand006/awesome-physical-ai) - Hardware reference covering 22 edge-AI chip companies, with TOPS figures labeled by precision and by vendor or independent source.
 - [Awesome Robotics](https://github.com/kiloreux/awesome-robotics) - General robotics resources.
 - [Awesome Robotics Libraries](https://github.com/jslee02/awesome-robotics-libraries) - Robotics software libraries.
 - [Awesome Robotics 3D](https://github.com/zubair-irshad/Awesome-Robotics-3D) - 3D vision for robotics.
