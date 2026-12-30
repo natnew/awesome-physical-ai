@@ -32,7 +32,7 @@ Built for researchers and practitioners across the stack — from foundations to
 <p align="center">
 
 
-  <sub><strong>Last updated:</strong> 2026-12-19 &middot; <strong>269 entries</strong> across 14 canonical categories</sub>
+  <sub><strong>Last updated:</strong> 2026-12-30 &middot; <strong>269 entries</strong> across 14 canonical categories</sub>
 
 
 
@@ -636,6 +636,7 @@ Physical robots for research and development.
 - [ALOHA Hardware](https://tonyzhaozh.github.io/aloha/) - Low-cost bimanual teleoperation system (~$20k).
 - [Gello](https://wuphilipp.github.io/gello/) - General, low-cost, and intuitive teleoperation framework.
 - [Open Dynamic Robot Initiative](https://open-dynamic-robot-initiative.github.io/) - Open-source modular robot for legged locomotion research.
+- [OpenZilo](https://github.com/ziloai/OpenZilo) - Smart-ring development platform with a Python SDK for using speech and hand gestures as inputs for robot interaction.
 - [Stanford Pupper](https://stanfordstudentrobotics.org/pupper) - Open-source quadruped robot kit.
 - [Open Manipulator](https://emanual.robotis.com/docs/en/platform/openmanipulator_x/overview/) - Affordable open-source robot arm from Robotis.
 - [LeRobot Hardware](https://github.com/huggingface/lerobot) - Reference designs for low-cost robot arms.
@@ -643,7 +644,6 @@ Physical robots for research and development.
 - [Gearotons M17](https://github.com/tomrodinger/servomotor) - Open-source NEMA 17 integrated servomotor with built-in driver, motion controller and encoder, controlled over RS-485.
 - [SO-ARM 102](https://github.com/roboninecom/SO-ARM-102) - 3D-printable leader-follower arm with five arm degrees of freedom plus a parallel gripper, open CAD, a bill of materials, assembly instructions, and a follower URDF for LeRobot workflows.
 <!-- tags: open-source -->
-- [OpenZilo](https://github.com/ziloai/OpenZilo) - Smart-ring development platform with a Python SDK for using speech and hand gestures as inputs for robot interaction.
 
 
 ## Conferences
