@@ -109,7 +109,7 @@ Once the above feels clear, continue into imitation learning, generalist robot p
 - [Community](#community)
 - [Newsletters & Blogs](#newsletters--blogs)
 - [People to Follow](#people-to-follow)
-- [Get Started](#get-started)
+- [Get Started](#quick-start-path)
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contributing](#contributing)
 
